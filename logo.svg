@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a3a5c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Book shape -->
+  <rect x="15" y="20" width="40" height="75" rx="4" fill="url(#bookGrad)" />
+  <rect x="55" y="20" width="50" height="75" rx="4" fill="url(#bookGrad)" opacity="0.85"/>
+  <!-- Spine -->
+  <rect x="52" y="20" width="6" height="75" fill="#1a3a5c" opacity="0.5"/>
+  <!-- Cross on right page -->
+  <rect x="73" y="38" width="4" height="30" rx="2" fill="#fff" opacity="0.9"/>
+  <rect x="65" y="48" width="20" height="4" rx="2" fill="#fff" opacity="0.9"/>
+  <!-- Lines on left page -->
+  <rect x="22" y="42" width="26" height="3" rx="1.5" fill="#fff" opacity="0.6"/>
+  <rect x="22" y="52" width="26" height="3" rx="1.5" fill="#fff" opacity="0.6"/>
+  <rect x="22" y="62" width="20" height="3" rx="1.5" fill="#fff" opacity="0.6"/>
+  <rect x="22" y="72" width="26" height="3" rx="1.5" fill="#fff" opacity="0.6"/>
+</svg>
